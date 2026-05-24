@@ -23,14 +23,17 @@ Dự án này triển khai mô hình Quy hoạch Tuyến tính Nguyên(ILP - Int
 ### 2: Kích hoạt môi trường ảo (Virtual Environment)
 
 Để đảm bảo chương trình chạy với đầy đủ các thư viện đã cài đặt sẵn trong môi trường ảo `venv`, hãy mở Terminal / Command Prompt tại thư mục chứa dự án và gõ lệnh kích hoạt:
+
 .\venv\Scripts\Activate.ps1
 
 ### 3. Cài đặt các thư viện phụ thuộc
 
 Mở Terminal / Command Prompt tại thư mục chứa dự án và chạy lệnh sau để cài đặt các gói thư viện cần thiết:
+
 pip install pandas pulp numpy openpyxl
 
 ### 4. Khởi chạy chương trình
 
 Đảm bảo file dữ liệu Excel Dataset_Anonymized_Invigilator_Assignment_Problem.xlsx đã nằm chung thư mục với file code. Tiến hành chạy chương trình bằng lệnh:
+
 python IAP_Solver.py
